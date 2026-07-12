@@ -13,6 +13,8 @@
 
     --bg-fill-color: rgb(230, 221, 221);
 
+    --bg-food-color: rgb(243, 102, 102);
+
     /* Spacing variable */
     --space-xs: 4px;
     --space-sm: 8px;
@@ -81,4 +83,7 @@ section .infos{
 }
 .fill{
     background-color: var(--bg-fill-color);
+}
+.food{
+    background-color: var(--bg-food-color);
 }
